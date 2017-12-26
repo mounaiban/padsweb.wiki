@@ -1,0 +1,16 @@
+Public Archive of Days Since Timers
+===================================
+
+PADS is a so-called long-term stopwatch app. Think of a normal stopwatch,
+except that it counts time in days instead of seconds.
+
+PADS was intended to be an answer to the various 'days since' apps found 
+in mobile download stores such as Apple's App Store and Google Play. It 
+aims to be more device-independent than those apps, and will be free from 
+advertising as long as it lives.
+
+PADS is a web browser app that runs on the Django framework. The app is 
+hosted on a web server, and accessed from a web browser.
+
+This Wiki is a place for documentation that is deemed too verbose for the
+README file.
