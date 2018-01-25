@@ -36,8 +36,7 @@ A minimal installation basically boils down to the following steps:
 
    iii) Install Django in it, if you have not done so.
 
-        + Command: ``pip install django==1.11.2``.
-        + Important: As of version 0.5.832, only Django 1.11 is known to work. Note the double equals to override the version. The conventions in this guide are catered for 1.11.
+        + Command: ``pip install django``.
 
  PROTIP: You will have to force a higher Python version when creating the environment if your system defaults to creating environments that contain Python interpreters of versions 3.5.x or earlier. Beware of systems that default to creating Python 2.x environments, PADS will fail to run in them with typically-Python cryptic error messages.
 
@@ -59,7 +58,7 @@ A minimal installation basically boils down to the following steps:
    + Edit the project-level ``settings.py`` and ``urls.py`` configuration files.
    + In ``settings.py``: Add the IP address of the machine to ``ALLOWED_HOSTS``, add ``padsweb.apps.PadswebConfig`` (case-sensitive) to ``INSTALLED_APPS``. The IP Address is a string.
    + In ``urls.py``: Import ``include`` in addition to the existing imports from ``django.urls``.
-   + Add ``url(r'^pads/', include(padsweb.urls))`` as an item to ``urlpatterns``.
+   + Add ``path(r'^pads/', include(padsweb.urls))`` as an item to ``urlpatterns``.
    + This makes PADS accessible from ``/pads``, from your test server's address.
 
 7. Prepare the database migrations. For now, Django's built-in SQLite database engine will be used.
