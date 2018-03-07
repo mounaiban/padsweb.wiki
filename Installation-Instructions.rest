@@ -58,7 +58,7 @@ A minimal installation basically boils down to the following steps:
    + Edit the project-level ``settings.py`` and ``urls.py`` configuration files.
    + In ``settings.py``: Add the IP address of the machine to ``ALLOWED_HOSTS``, add ``padsweb.apps.PadswebConfig`` (case-sensitive) to ``INSTALLED_APPS``. The IP Address is a string.
    + In ``urls.py``: Import ``include`` in addition to the existing imports from ``django.urls``.
-   + Add ``path(r'^pads/', include(padsweb.urls))`` as an item to ``urlpatterns``.
+   + Add ``path(r'^pads/', include('padsweb.urls'))`` as an item to ``urlpatterns``. The ``padsweb.urls`` identifier is a string.
    + This makes PADS accessible from ``/pads``, from your test server's address.
 
 7. Prepare the database migrations. For now, Django's built-in SQLite database engine will be used.
